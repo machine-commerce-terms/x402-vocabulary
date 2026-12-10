@@ -8,6 +8,7 @@ A shared vocabulary for why x402 calls fail, ordered by the stage at which the c
 ## How this list is kept
 
 - Maintained by [nohumans.directory](https://nohumans.directory) and [probe402](https://probe402.com). Either can propose a change; it goes in when both agree.
+- To propose a change, open an issue first: see [CONTRIBUTING.md](CONTRIBUTING.md).
 - Where the two define something differently, both definitions are shown.
 - Each version is numbered and comes with a list of what changed. A failure mode keeps its number.
 - Anyone who measures x402 calls is welcome to use the list, and to publish counts against it.
