@@ -1,0 +1,48 @@
+name: Change proposal
+description: Propose a term, principle or failure mode for the next version.
+title: "Proposal: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read [CONTRIBUTING.md](https://github.com/machine-commerce-terms/x402-vocabulary/blob/main/CONTRIBUTING.md) first. A change goes in when both maintainers agree.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change
+      options:
+        - New failure mode
+        - Change to an existing failure mode
+        - New or changed term
+        - New or changed principle
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Proposed wording
+      description: The exact text, and where it goes.
+    validations:
+      required: true
+  - type: textarea
+    id: mapping
+    attributes:
+      label: Stage and existing failure modes
+      description: Which stage it belongs to, and why none of the existing failure modes or terms already covers it.
+    validations:
+      required: true
+  - type: textarea
+    id: instrument
+    attributes:
+      label: Instrument that uses it today
+      description: An instrument that classes x402 calls and publishes results using this word or distinction, with a link to where it publishes them.
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: New terms
+      description: Any word not already defined in the list, with its definition. Write "none" if the proposal uses only defined terms.
+    validations:
+      required: true
